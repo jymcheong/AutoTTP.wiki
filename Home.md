@@ -10,4 +10,4 @@ You need to start Empire &/or Metasploit for API to connect to:
 
 ### Edit c2_settings.py
 
-Change the file to use the username & password accordingly.
+Change to your username & password accordingly in c2_settings.py.
